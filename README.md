@@ -5,7 +5,7 @@ I built this lab with some cheap components I ordered online and a leftover Siem
 <br>
 The sensor and LCD function as a "machine" with an interface that displays the machine's state, such as "No obstacle detected" or "Obstacle detected!" By hacking the PLC or HMI, you can manipulate the sensor’s behavior, even though the LCD will continue to show the same output.
 <br>
-![Siemens lab](https://raw.githubusercontent.com/jdkok02/ICS-Siemens-demo-lab/main/ICS_demo_lab.JPG)
+![Siemens lab](https://raw.githubusercontent.com/jdkok02/ICS-Siemens-demo-lab/main/ICS_demo_lab.jpg)
 
 
 ## Requirements <br>

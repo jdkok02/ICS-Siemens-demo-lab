@@ -9,7 +9,7 @@ The sensor and LCD function as a "machine" with an interface that displays the m
 ![Siemens lab](https://raw.githubusercontent.com/jdkok02/ICS-Siemens-demo-lab/main/ICS_demo_lab.jpg)
 
 
-## Requirements <br>
+## :floppy_disk:  Requirements <br>
 **ESP-WROOM-32** <br>
 **OLED screen** <br>
 **Infrared sensor** <br>
@@ -19,7 +19,7 @@ The sensor and LCD function as a "machine" with an interface that displays the m
 
 https://www.hackerstore.nl/Artikel/1617
 
-## Machine & sensor
+## :bulb:  Machine & sensor
 
 1. After studying the pinout of the ESP32-WROOM-32 microcontroller and the other components the wiring will be as following. 
 
@@ -53,7 +53,7 @@ VCC – VCC <br>
 K1 – DI4 (PLC) <br>
 </br>
 
-## PLC & HMI
+## :desktop_computer:  PLC & HMI
 
 1. Change your adapter settings to a dual adapter and set your ip address to a safe address in the 192.168.0.x range (default for Siemens hardware). For example use: 192.168.1.50
 

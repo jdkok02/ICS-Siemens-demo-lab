@@ -66,6 +66,10 @@ K1 – DI4 (PLC) <br>
 ## :green_book:  Tips & tricks
 
 1. Take a snapshot of the Siemens TIA Portal installation software, as the free trial expires after 21 days. <br>
+<br>
 2. Connect your PLC and HMI to a switch, so you can perform network attacks by plugging your own device into it. <br>
+<br>
 3. Interested in monitoring Profinet (or Modbus) traffic on the network? Use a switch with a SPAN port and connect your device running Wireshark to the network. <br>
+<br>
 4. A common issue when flashing microcontrollers is the baud rate during the upload. Check the ESP32 documentation for the correct rate. <br>
+<br>

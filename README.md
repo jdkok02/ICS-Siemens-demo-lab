@@ -25,7 +25,7 @@ https://www.hackerstore.nl/Artikel/1617
 
 ![ESP32 Pinout](https://raw.githubusercontent.com/jdkok02/ICS-Siemens-demo-lab/main/ESP32_pinout.JPG)
 
-2. Connect the following pins together.
+2. Connect the following pins.
 
 **ESP32** <br>
 D18 – Relay (IN1) <br>
@@ -55,8 +55,8 @@ K1 – DI4 (PLC) <br>
 
 ## PLC & HMI
 
-1. Change your adapter settings to a dual adapter and change your ip address to a safe address in the 192.168.0.x range (default for Siemens hardware). For example use: 192.168.1.50
+1. Change your adapter settings to a dual adapter and set your ip address to a safe address in the 192.168.0.x range (default for Siemens hardware). For example use: 192.168.1.50
 
 3. Download the STEP 7 Basic/Professional DVD 1 here: https://support.industry.siemens.com/cs/document/109963850/simatic-step-7-incl-safety-s7-plcsim-and-wincc-v20-trial-download?dti=0&lc=en-NL
 
-4. Connect your PLC and HMI and program them to your liking. Make sure both devices are on the same subnet, most easy to keep using 192.168.0.x
+4. Connect your PLC and HMI and program them to your liking. Make sure both devices are on the same subnet, it's easiest to keep using the 192.168.0.x range.

@@ -23,7 +23,7 @@ https://www.hackerstore.nl/Artikel/1617
 
 1. After studying the pinout of the ESP32-WROOM-32 microcontroller and the other components the wiring will be as following. 
 
-![ESP32 Pinout](https://raw.githubusercontent.com/jdkok02/ICS-Siemens-demo-lab/main/ESP32_pinout.JPG)
+![ESP32 Pinout](https://raw.githubusercontent.com/jdkok02/ICS-Siemens-demo-lab/main/ESP32_pinout.jpg)
 
 2. Connect the following pins.
 

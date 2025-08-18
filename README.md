@@ -53,7 +53,7 @@ VCC – VCC <br>
 K1 – DI4 (PLC) <br>
 </br>
 
-4. Flash the C++ code to your ESP32 using Arduino IDE.
+3. Flash the C++ code to your ESP32 using Arduino IDE.
 
 ## :desktop_computer:  PLC & HMI
 

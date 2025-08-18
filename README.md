@@ -53,6 +53,8 @@ VCC – VCC <br>
 K1 – DI4 (PLC) <br>
 </br>
 
+4. Flash the C++ code to your ESP32 using Arduino IDE.
+
 ## :desktop_computer:  PLC & HMI
 
 1. Change your adapter settings to a dual adapter and set your ip address to a safe address in the 192.168.0.x range (default for Siemens hardware). For example use: 192.168.1.50
@@ -60,3 +62,10 @@ K1 – DI4 (PLC) <br>
 3. Download the STEP 7 Basic/Professional DVD 1 here: https://support.industry.siemens.com/cs/document/109963850/simatic-step-7-incl-safety-s7-plcsim-and-wincc-v20-trial-download?dti=0&lc=en-NL
 
 4. Connect your PLC and HMI and program them to your liking. Make sure both devices are on the same subnet, it's easiest to keep using the 192.168.0.x range.
+
+## :green_book:  Tips & tricks
+
+1. Take a snapshot of the Siemens TIA Portal installation software, as the free trial expires after 21 days.
+2. Connect your PLC and HMI to a switch, so you can perform network attacks by plugging your own device into it.
+3. Interested in monitoring Profinet (or Modbus) traffic on the network? Use a switch with a SPAN port and connect your device running Wireshark to the network.
+4. "A common issue when flashing microcontrollers is the baud rate during the upload. Check the ESP32 documentation for the correct rate."
